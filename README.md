@@ -1,5 +1,9 @@
 # Charred Cabbage, Brown Butter, Lemon
 
+[![make.fun](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f.svg)](https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+![rank](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/nexrodestro/nexro-recipe-3-ingredient-clean/rank.svg)
+![reward](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/nexrodestro/nexro-recipe-3-ingredient-clean/reward.svg)
+
 One line, three cheap ingredients — cabbage, butter, lemon — and one
 small trick: char the wedges in a dry, ripping-hot pan before basting
 them in nutty brown butter with lemon, so a humble cabbage tastes
